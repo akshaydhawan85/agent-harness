@@ -1,5 +1,7 @@
 # Agent Harness
 
+[![ci](https://github.com/akshaydhawan85/agent-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/akshaydhawan85/agent-harness/actions/workflows/ci.yml)
+
 **A small, readable tool-calling agent loop with the controls that make an agent safe to run unattended.**
 
 Step, tool, time and token budgets. Human approval for risky tools. Loop detection. Prompt-injection flagging. Secret redaction. A structured trace. Checkpoint and resume. And an **eval runner that checks behaviour**, not just the final text.
